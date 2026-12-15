@@ -18,7 +18,7 @@ Man continued to prosper, eventually again turning against God with a tower to h
 
 ## The Call
 
-Noah was called a "just man, perfect in his generations." He had three sons: Shem, Ham, and Japeth. God calls to Noah and tells him that he plans to destroy the earth. He tells Noah to create an ark (literally "box," only used here and the basket with which Moses was set into the river). Interestingly, it is to be made of gopher wood and covered, inside and out, with "pitch" which could also be translated as "henna bush," "deny," "atonement," or "ransom." Each of those other translations are interesting when you consider that pitch on the inside of the boat would be a sticky mess. Perhaps the outside was pitched for water-tightness and the inside was made holy - atoned for - by God.
+Noah was called a "just man, perfect in his generations." He had three sons: Shem, Ham, and Japheth. God calls to Noah and tells him that he plans to destroy the earth. He tells Noah to create an ark (literally "box," only used here and the basket with which Moses was set into the river). Interestingly, it is to be made of gopher wood and covered, inside and out, with "pitch" which could also be translated as "henna bush," "deny," "atonement," or "ransom." Each of those other translations are interesting when you consider that pitch on the inside of the boat would be a sticky mess. Perhaps the outside was pitched for water-tightness and the inside was made holy - atoned for - by God.
 
 God then gives the dimensions and tells him that a flood is coming.
 
@@ -52,7 +52,7 @@ Noah dies at 950 years of age, making him the third longest-lived human of all t
 
 After the events of the flood, we have another list of names.
 
-### Japeth
+### Japheth
 
 Japheth > Gomer > Ashkenaz, Rifat, Togarmah
 Japheth > Javan > Elishah, Tarshish, Kittim, Dodanim
@@ -69,7 +69,7 @@ These stayed in and around the land of Israel
 
 ### Shem
 
-Shem > Elam, Ashshur, Arpachsbad (>Shelah > Ever (>Peleg, Joktan(>Almodad, Shelef, Hazarmavet, Jerah, Hadoram, Uzal, Diklah, Oval, Avimael, Sheva, Ofir, Havilah, Jobab))), Lud, Aaram (> Uz, Hul, Geter, Mash)
+Shem > Elam, Ashshur, Arpachshad (>Shelah > Ever (>Peleg, Joktan(>Almodad, Shelef, Hazarmavet, Jerah, Hadoram, Uzal, Diklah, Oval, Avimael, Sheva, Ofir, Havilah, Jobab))), Lud, Aram (> Uz, Hul, Geter, Mash)
 
 These all moved to the east
 

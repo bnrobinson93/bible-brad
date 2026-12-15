@@ -17,7 +17,7 @@ Is it ok to do “just anything” unto God?
 
 For example:
 
-- Is it ok to pray to saints if I’ve come from Catholocism
+- Is it ok to pray to saints if I’ve come from Catholicism
 - Is it ok be “spiritual” and a Christian?
 - Is there anything wrong with studying other religions?
 
@@ -49,7 +49,7 @@ The answer: kinda…
   - Moses recalled back to God’s promises to save His people and [[God]] relented
 - Turning this back to us:
   - What is considered your norm?
-    - Frusteration or anger
+    - Frustration or anger
     - Lust
     - Going to a bar or club or just ‘hanging with the guys’
     - Scrolling through Instagram
@@ -63,7 +63,7 @@ The answer: kinda…
   - Don’t forget: though [[God]] wants us to worship Him the way He likes, He remembers His promises and withholds his wrath for Jesus’s sake
 
 > [!important]  
-> Question: What are some exampes of things you have as a norm that shouldn’t be?What are things you could replace it with or how can you avoid it?
+> Question: What are some examples of things you have as a norm that shouldn’t be? What are things you could replace it with or how can you avoid it?
 
 - Ok, so we know what [[God]] maybe doesn’t want us to do. So what does [[God]] **want** us to do?
   - [[Love]] [[God]] and profess Jesus

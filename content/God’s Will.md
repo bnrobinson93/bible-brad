@@ -25,14 +25,14 @@ Verses:
 
 ## Known
 
-- Explicitly said in the Old Testament that [[God]] will bring about his devine plan according to his will: instructions and the Messiah
+- Explicitly said in the Old Testament that [[God]] will bring about his divine plan according to his will: instructions and the Messiah
 - 1 Thes calls us to be holy even if it comes at the cost us everything
 
 ## Unknown
 
 - God’s sovereign plan and future for you
 - Knowing this means knowing that you’re walking in step with God’s plan for you
-- The \#1 way to learn more about God’s unknown will - his plan for you - is to focus on adhering to his known will; sepcifical the moral instructions and obedeince
+- The \#1 way to learn more about God’s unknown will - his plan for you - is to focus on adhering to his known will; specifically the moral instructions and obedience
 - Without first being obedient in the things [[God]] has already called us to, gaining clarity on the “gray areas” is nearly impossible
 
 - Rom 12:2

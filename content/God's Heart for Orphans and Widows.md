@@ -28,7 +28,7 @@ Deut 24:22 - and you shall remember those that got doesn't forget
 
 We, as society should find these people. We should make them strong. we should honor them. We should invite them to dinner. You should be their family. You don't replace them, you don't send kids away. You help and [[Love]] them. Parents have a mission and it's not ours to supplant that, we should empower them to do so
 
-Deut 16 - feasts but only the ones around harvest. v9, shavuout: celebrate with an offering. V11, sukkot: rejoice before [[God]] and invite son, daughter, levite, stranger, orphan, widow that are in your midst and remember that you were slaves. Tabernacles: gather and rejoice with your son, daughter, levite, widow, orphan
+Deut 16 - feasts but only the ones around harvest. v9, Shavuot: celebrate with an offering. V11, sukkot: rejoice before [[God]] and invite son, daughter, levite, stranger, orphan, widow that are in your midst and remember that you were slaves. Tabernacles: gather and rejoice with your son, daughter, levite, widow, orphan
 
 Nourish and include them just like you would your son and daughter. They're a part of your family and should rejoice with you. They're not a charity they're a part of your life
 

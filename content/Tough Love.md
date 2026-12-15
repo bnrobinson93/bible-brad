@@ -25,7 +25,7 @@ publish: true
 - The Devil prowls like a hungry lion (1 Pet 5:8)
   > Be sober and alert. Your enemy the devil, *like a roaring lion,*  
   >  is on the prowl looking for someone to devour.
-- Many are lead down the path that leads to destruction - the law of [[sin]] & death (Matt 7:13-14)
+- Many are led down the path that leads to destruction - the law of [[sin]] & death (Matt 7:13-14)
   > "Enter through the narrow gate, because the gate is wide and the way is spacious that leads to destruction, and there are many who enter through it. But the gate is narrow and the way is difficult that leads to life, and there are few who find it.
 - The [[LORD]] uses tough [[Love]] on us as Christians (Heb 12:3-13)
 
@@ -76,7 +76,7 @@ publish: true
 - Whether we show tough [[Love]] or “real” love, our end goal should be the other person’s ultimate safety, standing in Christ, and well-being
 
 > [!important]  
-> Question: Do you have any experience in showing tough love?Are there any general rules of thumbs to apply? (i.e. is the line “sin” or something else)Do you have anyone in your life where you’ve needed to show tough love? Did it work out?
+> Question: Do you have any experience in showing tough love? Are there any general rules of thumbs to apply? (i.e. is the line “sin” or something else)Do you have anyone in your life where you’ve needed to show tough love? Did it work out?
 
 ## Related Reading
 

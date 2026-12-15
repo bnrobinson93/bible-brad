@@ -54,11 +54,11 @@ publish: true
   >
   > and be injured, ensnared, and captured.
 
-- [[God]] asks, “who is the bible for, tottlers?”
-- [[Isaiah]] claims that only tottlers take a verse here or there as opposed to understanding the more abstract context of scripture
+- [[God]] asks, “who is the bible for, toddlers?”
+- [[Isaiah]] claims that only toddlers take a verse here or there as opposed to understanding the more abstract context of scripture
 - God’s message is simple: “Provide security to the one who is exhausted. Offer rest” — basically, watch out for your neighbor, the oppressed, etc
 - Some have made it judgements, measures (line meaning plumb line as in construction)
-- [[God]] asks “am I speaking in a foreigh language?? THIS IS SIMPLE”
+- [[God]] asks “am I speaking in a foreign language?? THIS IS SIMPLE”
 - As a response to his rhetorical, he **makes** (becomes v.13) the word of the LORD what they wanted, so that they may stumble back to Him
   - Isa 29:22-23
     > So this is what the LORD, the one who delivered Abraham, says to the family of Jacob:
@@ -77,14 +77,14 @@ publish: true
 
 What was the message here?
 
-- This was prophesying the Pharasees
+- This was prophesying the Pharisees
 - They tended to ask for each measure, saying God’s word was too vague
   - Examples:
     - [[God]] commands that we eat matza during Passover, how much?
     - [[God]] commands that we not work on Sabbath, what is work?
     - [[God]] commands that we offer food to the needy (corners of the field), how big is a “corner”?
   - While almost never maliciously applied, we often have these same thoughts!
-- [[God]] is frusterated because his message is purely: sanctify my name and bless those around you; from there, things will largely work themselves out (v28-29)
+- [[God]] is frustrated because his message is purely: sanctify my name and bless those around you; from there, things will largely work themselves out (v28-29)
 
 ## New Testament
 
@@ -109,9 +109,9 @@ A child’s psychology ([webmd](https://www.webmd.com/brain/what-to-know-about-c
 
 - Ages 2-4 — no understanding of abstraction
 - Ages 7-12 — children begin to understand logic and rationality, but only concretely (what they can see and touch)
-- After adolence, adults are then able to understand abstract thought
+- After adolescence, adults are then able to understand abstract thought
 - The risk to being a “concrete” thinker is lack of empathy, the inability to be flexible in thought, and lack of creativity
 - Commonly, this is the black-and-white thinker vs someone who lives by the spirit
 
 > [!important]  
-> Question: I can often turn God’s word into a checklist or think through exactly what the scripture says, thinking “did he really say…”. This is a lie from the devil and we should flee from this thinking! (Gen 3:1)The only response we are called to have is, instead, faith that things will work themselves out.What are some ways to safeguard ourselves from this line of thinking?
+> Question: I can often turn God’s word into a checklist or think through exactly what the scripture says, thinking “did he really say…”. This is a lie from the devil and we should flee from this thinking! (Gen 3:1)The only response we are called to have is, instead, faith that things will work themselves out. What are some ways to safeguard ourselves from this line of thinking?

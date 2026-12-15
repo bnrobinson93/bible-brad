@@ -17,7 +17,7 @@ Related verses:
   [**[[Proverbs]] 3:5-6**](https://dailyverses.net/proverbs/3/5-6)
 - When I am afraid, I put my trust in you.
   [**Psalm 56:3**](https://dailyverses.net/psalms/56/3)
-- Let the morning bring me word of your unfailing love, foror I have put my trust in you.Show me the way I should go,for to you I entrust my life.
+- Let the morning bring me word of your unfailing love, for I have put my trust in you. Show me the way I should go, for to you I entrust my life.
   [**Psalm 143:8**](https://dailyverses.net/psalms/143/8)
 - “Therefore I tell you, do not worry about your life, what you will eat or drink; or about your body, what you will wear. Is not life more than food, and the body more than clothes? Look at the birds of the air; they do not sow or reap or store away in barns, and yet your heavenly Father feeds them. Are you not much more valuable than they? Can any one of you by worrying add a single hour to your life?
   **[Matt 6:25-27](https://www.biblegateway.com/passage/?search=[[Matthew]]+6&version=NIV)**

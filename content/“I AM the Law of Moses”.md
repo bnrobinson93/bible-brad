@@ -18,7 +18,7 @@ If you haven’t seen it yet, _The Chosen_ is a Christian telling of the story o
 
 Back in October, the trailer for season three was dropped and a single line sparked some controversy
 
-The scene is that a Pharasee was getting in [[Yeshua|Jesus]]’s face saying that if he didn’t renounce His teachings, that they would have to exercise the [[Law of Moses]] (Deut 12:32-13:5) As for that prophet or dreamer, he must be executed”). [[Yeshua|Jesus]] retorts with “I AM the [[Law of Moses]]”
+The scene is that a Pharisee was getting in [[Yeshua|Jesus]]’s face saying that if he didn’t renounce His teachings, that they would have to exercise the [[Law of Moses]] (Deut 12:32-13:5) As for that prophet or dreamer, he must be executed”). [[Yeshua|Jesus]] retorts with “I AM the [[Law of Moses]]”
 
 ## Why the Controversy
 
@@ -26,7 +26,7 @@ The scene is that a Pharasee was getting in [[Yeshua|Jesus]]’s face saying tha
 
 > _Behold, I am the law, and the light. Look unto me, and endure to the end, and ye shall live; for unto him that endureth to the end will I give eternal life._ _**- 3 Nephi 15:9**_
 
-- Dallas Jenkins, creator of The Chosen, is an evangelical Christian (his dad is Jerry B Jenkins, author of the Left Behind books) and has explicitly [denied that the shoe has any afiliation with any religious organization, including Mormonism](https://youtu.be/SZrZ4meAoOk), nor is it meant to replace or supplant scripture
+- Dallas Jenkins, creator of The Chosen, is an evangelical Christian (his dad is Jerry B Jenkins, author of the Left Behind books) and has explicitly [denied that the shoe has any affiliation with any religious organization, including Mormonism](https://youtu.be/SZrZ4meAoOk), nor is it meant to replace or supplant scripture
 
 ### Misunderstanding the I AM
 
@@ -66,7 +66,7 @@ The scene is that a Pharasee was getting in [[Yeshua|Jesus]]’s face saying tha
 - What was really meant: [[Deuteronomy]] 18:15-19](<https://www.biblegateway.com/passage/?search>=[[Deuteronomy]]+18%3A15-19&version=ESV); c.f. [[[Acts]] 3:22](https://www.biblegateway.com/passage/?search=[[Acts]]%203%3A22&version=ESV)-23
   - The Lord your [[God]] will raise up for you a prophet like me from among you – from your fellow Israelites; you must listen to him.
   - Moses said, ‘The Lord your [[God]] will raise up for you a prophet like me from among your brothers. You must obey him in everything he tells you. Every person who does not obey that prophet will be destroyed and thus removed from the people.’
-    - Rom 11: pruning the tree (v17, “Now if some of the branches were broken off”) but not fosaking it (v1 “has [[God]] rejected his people? Absolutely not!”)
+    - Rom 11: pruning the tree (v17, “Now if some of the branches were broken off”) but not forsaking it (v1 “has [[God]] rejected his people? Absolutely not!”)
 
 > [!important]  
-> Question: What do y’all think? Is [[Yeshua|Jesus]] the law or is that a stretch?In my opinion, [[Yeshua|Jesus]] is entirely the [[Law of Moses]]. He is also the entire Old Testament. He is the Word that [[John]] talks about. He embodies God’s character and spirit, a perfect manifestation for what [[God]] wished that man could have been - perfect in every way. As such, he serves as a role model of how to live out a righteous life. Paul draws clear distinctions between where our salvation comes from: by grace and through faith in Jesus, and how we are to live: as slaves to righteousness. Righteousness (tsedeq, H6663) is the idea of justice, making something right, or clearing one’s name. We are to be slaves to the one who clears our names, Jesus, and follow His example by seving those around us, calling out hypocrisy, living with compassion and love, and reaching first for those that society looks down upon. That IS what the [[Law of Moses]] defines. The [[Law of Moses]] often gets a bad repuation of a rule book full of weird laws that are outdated and cruel but MOST of them were things like helping an animal in need, not putting yourself into debt, not charging interest to your family, and other such “common sense” things that we now take for granted.
+> Question: What do y’all think? Is [[Yeshua|Jesus]] the law or is that a stretch? In my opinion, [[Yeshua|Jesus]] is entirely the [[Law of Moses]]. He is also the entire Old Testament. He is the Word that [[John]] talks about. He embodies God’s character and spirit, a perfect manifestation for what [[God]] wished that man could have been - perfect in every way. As such, he serves as a role model of how to live out a righteous life. Paul draws clear distinctions between where our salvation comes from: by grace and through faith in Jesus, and how we are to live: as slaves to righteousness. Righteousness (tsedeq, H6663) is the idea of justice, making something right, or clearing one’s name. We are to be slaves to the one who clears our names, Jesus, and follow His example by serving those around us, calling out hypocrisy, living with compassion and love, and reaching first for those that society looks down upon. That IS what the [[Law of Moses]] defines. The [[Law of Moses]] often gets a bad reputation of a rule book full of weird laws that are outdated and cruel but MOST of them were things like helping an animal in need, not putting yourself into debt, not charging interest to your family, and other such “common sense” things that we now take for granted.

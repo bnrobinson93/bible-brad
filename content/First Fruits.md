@@ -47,7 +47,7 @@ publish: true
 >**the firstfruits of those who have fallen asleep**. (21) For since death came through a man, the resurrection of the dead comes also through a man. (22) For as in Adam all die, so in Christ all will be made alive. (23) But each in his own turn: **Christ, the firstfruits; then, when he comes, those who belong to him**.
 
 - [[Yeshua|Jesus]] was the first to be resurrected into his new body, the one that will never die
-- Lazurus and the centurion’s daughter were resurrected prior but to their old, mortal bodies
+- Lazarus and the centurion’s daughter were resurrected prior but to their old, mortal bodies
 - Jesus’s resurrection allows our resurrection to be acceptable (kosher)
   >[_**[[Romans]] 4:25**_](https://biblia.com/bible/niv/Rom%204.25) *'He was delivered over to death for our sins and was raised to life for our justification.'*
   >
@@ -69,4 +69,4 @@ publish: true
 - The Feast of Firstfruits speaks of being separated from the world and **into** the Lord (consecrated).
 
 >[!important]  
->Question: What hope does the Feast of Firstfruits give us?For me, knowing that [[God]] called the shots going as far back as Moses - and potentially even Noah - is valuable. It helps prove that [[God]] is in control and that some things he asks for may not make sense at the time but will later. To use Firstfruits as an example, Israel no longer celebrates this command (breaking the law) because the early church found this time of year to be their best teaching tool as [[Yeshua|Jesus]] so perfectly fulfilled the Feast of Firstfruits.
+>Question: What hope does the Feast of Firstfruits give us? For me, knowing that [[God]] called the shots going as far back as Moses - and potentially even Noah - is valuable. It helps prove that [[God]] is in control and that some things he asks for may not make sense at the time but will later. To use Firstfruits as an example, Israel no longer celebrates this command (breaking the law) because the early church found this time of year to be their best teaching tool as [[Yeshua|Jesus]] so perfectly fulfilled the Feast of Firstfruits.

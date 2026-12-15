@@ -22,9 +22,9 @@ This is a fair question in my book. If I could sit down and talk with God, I'd p
 
 #### Those Who Humble Themselves as a Child
 
-1. The ranks that the deciples were thinking about are turned upside down
+1. The ranks that the disciples were thinking about are turned upside down
 2. A child has the least authority, the least knowledge, the least experience, and the smallest voice, yet, in [[God|God's]] eyes, this is desirable. While there's nothing wrong with earthly power, knowledge, skill, or influence, [[God]] doesn't ultimately care about them
-3. What makes someone great in [[God|God's]] eyes is their willingness to submit to his authority; their ability to blindly trust and turn to Him for for any and every need
+3. What makes someone great in [[God|God's]] eyes is their willingness to submit to his authority; their ability to blindly trust and turn to Him for any and every need
 4. Children don't worry themselves about how something _came to be_, it just **is** because their parents told them so. So too should we "just accept" what [[God]] has given us, namely the gift of salvation.
 5. We can't work ourselves out of our debt to Christ, nor should we spent our focus on how we even _could_. Instead, we should take the principles [[God]] handed us and apply them: to seek justice, [[Love]] mercy, and live faithfully (Matt 23:23)
 
@@ -40,11 +40,11 @@ This comes unprompted. [[Yeshua|Jesus]] just tosses it out there
 ### Whoever Would Cause Those Who Believe in Me to Sin
 
 1. From the last statement, the least of these would just be any true believer in Christ
-2. The millstone listed was one used by a donkey. This is in contrast to a smaller, hand-grinding stone. He is unabiguously saying that you should drown, with no chance at surviving (clearly hyperbole)
+2. The millstone listed was one used by a donkey. This is in contrast to a smaller, hand-grinding stone. He is unambiguously saying that you should drown, with no chance at surviving (clearly hyperbole)
 3. Temptation to [[sin]] is necessary but [[sin]] itself is not. Temptation can yield either proof of righteousness or inducement of evil
    - [[1 Corinthians]] 10:13
      > No temptation has overtaken you but such as is common to man; and [[God]] is faithful, who will not allow you to be tempted beyond what you are able, but with the temptation will provide the way of escape also, that you may be able to endure it.
-4. Several extreme examples are given to show the sevarity of [[sin]] in [[God|God's]] eyes
+4. Several extreme examples are given to show the severity of [[sin]] in [[God|God's]] eyes
 
 ## Lost Sheep
 

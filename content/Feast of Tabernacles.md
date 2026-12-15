@@ -40,7 +40,7 @@ publish: true
 - Geez that's a lot of bulls: 13+12+11+10+9+8+7+1=71. One for each nation at the time, plus Israel
   - Gen 10 lists the grandkids of Noah: 26 descendants of Shem, 30 descendants of Ham, and 14 descendants of Japheth. 70 total
   - Deut 32:8-9
-    >When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the bordersfn of the peoples according to the number of the sons of God. But the LORD’s portion is his people, Jacob his allotted heritage.
+    >When the Most High gave to the nations their inheritance, when he divided mankind, he fixed the borders of the peoples according to the number of the sons of God. But the LORD’s portion is his people, Jacob his allotted heritage.
 - Beyond that, we see this particular feast called out in several spots:
   - Deu 16:13–17
     >"You shall keep the Feast of Booths seven days, when you have gathered in the produce from your threshing floor and your winepress. You shall rejoice in your feast, you and your son and your daughter, your male servant and your female servant, the Levite, the sojourner, the fatherless, and the widow who are within your towns. For seven days you shall keep the feast to the LORD your [[God]] at the place that the LORD will choose, because the LORD your [[God]] will bless you in all your produce and in all the work of your hands, so that you will be altogether joyful. "Three times a year all your males shall appear before the LORD your [[God]] at the place that he will choose: at the Feast of Unleavened Bread, at the Feast of Weeks, and at the **Feast of Booths.** They shall not appear before the LORD empty-handed. Every man shall give as he is able, according to the blessing of the LORD your [[God]] that he has given you.
@@ -65,11 +65,11 @@ publish: true
 
 - Ok, so this feast is a big deal, but why?
 - Over the last few weeks, we’ve discussed how each feast has a “present” fulfilment and often has a “Jesus” fulfillment, and then will later have a “future” fulfillment
-- In the case of the Feast of Tabernacles our “Jesus” fulfillment is … well, [[Yeshua|Jesus]] himeself!
+- In the case of the Feast of Tabernacles our “Jesus” fulfillment is … well, [[Yeshua|Jesus]] himself!
 
 - [[John]] 1:14
 
-  >And the Word became flesh and dwelt (G4637, σκηνόω) among us, and we have seen his glory, glory as of the only Sonfn from the Father, full of grace and truth.
+  >And the Word became flesh and dwelt (G4637, σκηνόω) among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.
 
   **Strong's Definitions**: σκηνόω skēnóō, skay-no'-o; from G4636; **to tent or encamp**, i.e. (figuratively) to occupy (as a mansion) or (specially), to reside (as [[God]] did in the Tabernacle of old, a symbol of protection and communion):—dwell.
 
@@ -80,7 +80,7 @@ publish: true
   - When she's 6 months pregnant (9th or 10th month of the year), Elizabeth visits Mary who has just been given word from Gabriel that she, too, would become pregnant
   - If we assume Mary had indeed just become pregnant, as the text seems to indicate given that [[John]] leaps, Mary became pregnant in the latter half of the 9th month and would have given birth 40 weeks later, toward the end of the 6th month of the year, right around the Feast Of Tabernacles
   - We also know that the inn was full, meaning lots of visitors were in Jerusalem. This could have been the census or could be because of the feast (most conjecture that they aligned because it's easier to count everyone if you know they'll be in one place)
-  - This, all together, lends me to believe [[Yeshua|Jesus]] was born temporarily to this world in the very week that symbolizes temporary dwellings. A time that commemorates [[God]] being with us in the wilderness and guilding our path by a pillar of smoke and of fire
+  - This, all together, lends me to believe [[Yeshua|Jesus]] was born temporarily to this world in the very week that symbolizes temporary dwellings. A time that commemorates [[God]] being with us in the wilderness and guiding our path by a pillar of smoke and of fire
   - For more, see the [[Christmas]]
 
 ## Future Fulfillment
@@ -89,7 +89,7 @@ publish: true
 - This also is thought to be the time that, once [[God|God's]] wrath is poured out, we will feast in heaven with him, at the marriage supper of the lamb, that with the martyrs and saints
 
 - Rev 19:6-9
-  Then I heard what seemed to be the voice of a great multitude, like the roar of many waters and like the sound of mighty peals of thunder, crying out, “Hallelujah! For the Lord our [[God]] the Almighty reigns. Let us rejoice and exult and give him the glory, for the marriage of the Lamb has come, and his Bride has made herself ready; it was granted her to clothe herself with fine linen, bright and pure”— for the fine linen is the righteous deeds of the saints. And the angel saidfn to me, “Write this: Blessed are those who are invited to the marriage supper of the Lamb.” And he said to me, “These are the true words of God.”
+  Then I heard what seemed to be the voice of a great multitude, like the roar of many waters and like the sound of mighty peals of thunder, crying out, “Hallelujah! For the Lord our [[God]] the Almighty reigns. Let us rejoice and exult and give him the glory, for the marriage of the Lamb has come, and his Bride has made herself ready; it was granted her to clothe herself with fine linen, bright and pure”— for the fine linen is the righteous deeds of the saints. And the angel said to me, “Write this: Blessed are those who are invited to the marriage supper of the Lamb.” And he said to me, “These are the true words of God.”
 
 >[!important]  
 >Question: so, what do you think? Is this day worth celebrating? Why do you think there are so many sacrifices? Why are we required to keep it even in the new earth?

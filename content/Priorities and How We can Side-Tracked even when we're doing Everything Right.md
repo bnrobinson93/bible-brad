@@ -15,7 +15,7 @@ publish: true
 
 > Matt 6:33 "[speaking against anxiety about food, drink, cloth]: Seek first the kingdom of [[God]] and his righteousness and all these things will be added to you"
 
-> Matt 22:37-40 "Thou shalt [[Love]] the lord thy [[God]] with all thy hear, and all they sould, and with all thy mind. This i the first and great commandment. And the second is like it: though shlat [[Love]] thy neighbor as thyself. On these two commandments hang all the law and the prophets."
+> Matt 22:37-40 "Thou shalt [[Love]] the lord thy [[God]] with all thy heart, and all thy soul, and with all thy mind. This is the first and great commandment. And the second is like it: thou shalt [[Love]] thy neighbor as thyself. On these two commandments hang all the law and the prophets."
 
 > [[John]] 4:24 "God is Spirit and it is necessary for those who worship him to worship in spirit and in truth."
 
@@ -37,9 +37,9 @@ First off, no you, we, I don't. If you think otherwise, that's pride. But, let's
 
 ### Too Much Truth
 
-- We can get caught up in following this rule or that rule. [[Yeshua|Jesus]] says that what is important is Justice (greek: Kreses, decision - esp concerning right/wrong), Mercy (greek: eleos, mercy - kindness or good will towards the miserable and afflicted, joined with a desire to help them), and faith (greek: pestes, belief, moral conviction; hebrew: emanah - a sure covenant). That is, we should be generally mindful of right and wrong in our own lives and the lives of Christians around us but have compassion on the oppressed and lost, always remembering where we came from and the covenant of blood, the cross, that saved us.
+- We can get caught up in following this rule or that rule. [[Yeshua|Jesus]] says that what is important is Justice (greek: krisis, decision - esp concerning right/wrong), Mercy (greek: eleos, mercy - kindness or good will towards the miserable and afflicted, joined with a desire to help them), and faith (greek: pestes, belief, moral conviction; hebrew: emanah - a sure covenant). That is, we should be generally mindful of right and wrong in our own lives and the lives of Christians around us but have compassion on the oppressed and lost, always remembering where we came from and the covenant of blood, the cross, that saved us.
 
-> Matt 23:23-24 "Whoa to you, hypogrite scribes and Pharisees, because you tithe mint and dill and cumin but you have canceled the more important things of the law: justice, mercy, and faith; but it was necessary to do these things but not to cancel those things. Blind guides, those who strain the gnat but swallow the camel."
+> Matt 23:23-24 "Woe to you, hypocrite scribes and Pharisees, because you tithe mint and dill and cumin but you have canceled the more important things of the law: justice, mercy, and faith; but it was necessary to do these things but not to cancel those things. Blind guides, those who strain the gnat but swallow the camel."
 
 - Similarly, we can dig too deep into the word, looking for things that aren't there or answers that don't matter in [[God|God's]] eyes.
 

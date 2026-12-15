@@ -19,16 +19,16 @@ publish: true
 
 HOWEVER
 
-- We should consider Pauls words that ALL scripture is [[God]] breathed and profitiable for teaching, reproof, correction, and for training in righteousness so that we can be proved adequate (2 Tim 3:16-17). That includes the ugly stuff
+- We should consider Paul's words that ALL scripture is [[God]] breathed and profitable for teaching, reproof, correction, and for training in righteousness so that we can be proved adequate (2 Tim 3:16-17). That includes the ugly stuff
 - This is a good reminder to our depravity passed down from Adam (Rom 5:12). We can choose to water the seeds of destruction or [[Choose life]]
-- Paul reminds us that Israel’s past failures were done so that we can have an example. They are in the bible that we might not crave evil as they did. Now that we have these examples, we should not be imoral as some of them were (1 Cor 10:1, Num 25:1-9)
+- Paul reminds us that Israel’s past failures were done so that we can have an example. They are in the bible that we might not crave evil as they did. Now that we have these examples, we should not be immoral as some of them were (1 Cor 10:1, Num 25:1-9)
 
 ## [[Judges]] 19
 
 ### Context
 
 - In chapters 17-18, we follow the story of a man named [[Micah]] who steals silver and builds himself a little mini cult. The tribe of Dan eventually comes across him and steals out his priest and his idols so that they can “carry the gods” with them while they invaded a territory near by to settle in
-- [[Judges]] 19 settles into a store of immorality rather than idolitry
+- [[Judges]] 19 settles into a store of immorality rather than idolatry
 - This entire section underscores the depraved nature of our flesh and exactly what the world would look like if we had no [[God]] to rule us
 - These chapters come after Moses delivers the law so these highlight Israel’s indifference toward [[God]] and his law, preferring independence instead
 - Recall that the book of [[Judges]] shows us the consequences for these behaviors as well, and later [[God]] establishes a physical king as a response to the people cold heartedness. These passages are not meant to encourage this behavior

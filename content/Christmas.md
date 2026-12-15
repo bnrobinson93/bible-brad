@@ -25,7 +25,7 @@ publish: true
 - [[Luke]] 1:26-38
   > And i**n the sixth month** the angel Gabriel was sent from God unto a city of Galilee, named Nazareth, To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name *was* Mary. And the angel came in unto her, and said, Hail, *thou that art* highly favoured, the Lord *is* with thee: blessed *art* thou among women. And when she saw *him*, she was troubled at his saying, and cast in her mind what manner of salutation this should be. And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. ... Then said Mary unto the angel, How shall this be, seeing I know not a man? And the angel answered her, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born[fn] will be called holy—the Son of God. And behold, your relative Elizabeth in her old age has also conceived a son, and **this is the sixth month with her who was called barren**. For nothing will be impossible with God.”
 
-So this is the six month of Elizabeth’s pregenancy, not the sixth month of the year. That would place this in December
+So this is the sixth month of Elizabeth’s pregnancy, not the sixth month of the year. That would place this in December
 
 ### Mary and Elizabeth Meet
 
@@ -38,9 +38,9 @@ So this is the six month of Elizabeth’s pregenancy, not the sixth month of the
 
 - “The course of Abia” ... “According to the custom of the priests office”
 - [[1 Chronicles]] 24:1-19. v10: “the eight to Abijah.” This order was set up by David as a rotation across 24 divisions. Starting in post-biblical traditions, this was identified to be a weekly rotation. Each would attend the temple twice a year, one week at a time
-- After the Mccabean revolt, all divisions served during Hannukah and then started with the first in the first week of the first month, placing the 8th rotation (Abiyah) in the last week of the counting of the omer, the week of Pentecost, in the 3rd month. He would again meet, 6 months later, to serve his second duty
+- After the Maccabean revolt, all divisions served during Hannukah and then started with the first in the first week of the first month, placing the 8th rotation (Abiyah) in the last week of the counting of the omer, the week of Pentecost, in the 3rd month. He would again meet, 6 months later, to serve his second duty
 - The bible mentions a “multitude present at the time of the incense offering” implying this was likely his first service, around Pentecost, when there would be many people in the temple
-- From [encognitive.com](http://encognitive.com), its found that most women at the time ovulated with the full moon, so she would have become pregnant about two weeks after that
+- From [encognitive.com](http://encognitive.com), it's found that most women at the time ovulated with the full moon, so she would have become pregnant about two weeks after that
 - We know that Jesus’s birth was announced in the sixth month of Elizabeth’s pregnancy, and that she would have become pregnant around the third month of the year
 - With a nine month pregnancy, Elizabeth would have had [[John]] within days of Passover and Mary would have conceived somewhere in the second half of 9th month (otherwise Elizabeth would have only been 5 months pregnant) and given birth in the 6th month of the following year, right around the time of the feast of Tabernacles ([[John]] 1:14, And the Word became flesh and _Tabernacled_ among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.)
 
@@ -67,7 +67,7 @@ So this is the six month of Elizabeth’s pregenancy, not the sixth month of the
 - Any time stars align, they become brighter, so there would have been a bright star that was the joining of the stars named “righteous” and “king,” just at the feet of the “lion” constellation
 - Over the next month, 6 more conjunctions occur, with venus, jupiter, mars (ma’adim, bright or clearness), and Mercury (kokhav, meaning star)
 - That is literally: lion, bright or clear, king, righteous, star all came into conjunction
-- [[Daniel]] was given a prophetic vision in Bablylon of the coming of Jesus. When the Jews left Babylon to re-form Jerusalem, most stayed behind. Recall that [[Daniel]] was made the master over the astronomers (Dan 5:11, There is a man in your kingdom in whom is the spirit of the holy gods. In the days of your father, light and understanding and wisdom like the wisdom of the gods were found in him, and King Nebuchadnezzar, your father—your father the king—**made him chief of the magicians, enchanters, Chaldeans, and astrologers**,)
+- [[Daniel]] was given a prophetic vision in Babylon of the coming of Jesus. When the Jews left Babylon to re-form Jerusalem, most stayed behind. Recall that [[Daniel]] was made the master over the astronomers (Dan 5:11, There is a man in your kingdom in whom is the spirit of the holy gods. In the days of your father, light and understanding and wisdom like the wisdom of the gods were found in him, and King Nebuchadnezzar, your father—your father the king—**made him chief of the magicians, enchanters, Chaldeans, and astrologers**,)
 - I believe that the treasure that was given to [[Yeshua|Jesus]] was none other but [[Daniel]]’s own gifts. He trained those under his authority to watch for a sign and they approached when they saw it, delivering what [[Daniel]] had set aside for them
 
 - Matt 2 - Herod orders all boys under the age of 2 be killed. [[Yeshua|Jesus]] and fam move to Egypt:

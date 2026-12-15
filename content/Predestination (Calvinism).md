@@ -28,7 +28,7 @@ publish: true
   - **Irresistible grace** - when you are elected, you always will respond to [[God|God's]] word, through regeneration (no human involvement required)
   - Perseverance of the saints - an elect can never be removed from [[God|God's]] elect, even when apostate (reject [[God]] overtly)
 - Synergism - [[God]] and man work together
-- Monorgism - [[God]] alone does the work
+- Monergism - [[God]] alone does the work
 
 - [[John]] 6:59-66
   > [[Yeshua|Jesus]] said these things while he was teaching in the synagogue in Capernaum.  Then many of his disciples, when they heard these things, said, "This is a difficult saying! Who can understand it?"  When [[Yeshua|Jesus]] was aware that his disciples were complaining about this, he said to them, "Does this cause you to be offended?  Then what if you see the Son of Man ascending where he was before?  The Spirit is the one who gives life; human nature is of no help! The words that I have spoken to you are spirit and are life.  But there are some of you who do not believe." (**For [[Yeshua|Jesus]] had already known from the beginning who those were who did not believe**, and who it was who would betray him.)  So [[Yeshua|Jesus]] added, "**Because of this I told you that no one can come to me unless the Father has allowed him to come**." After this many of his disciples quit following him and did not accompany him any longer.
@@ -108,7 +108,7 @@ publish: true
   > _**and a rock that will make them fall,**_
   >
   > _**yet the one who believes in him will not be put to shame.**_"
-  > That was a fair bit but what does this mean? Well, the very end kind of answers that: its not that they Israel wasn’t elected, its that they pursued the law but by works - not by faith. They stumbled over truth on the way to spirit
+  > That was a fair bit but what does this mean? Well, the very end kind of answers that: it's not that they Israel wasn’t elected, its that they pursued the law but by works - not by faith. They stumbled over truth on the way to spirit
 - Eph 1:3-14
   > Blessed is the [[God]] and Father of our Lord [[Yeshua|Jesus]] Christ, who has blessed us with every spiritual blessing in the heavenly realms in Christ.  For he chose us in Christ before the foundation of the world that we may be holy and unblemished in his sight in love.  He did this by **predestining us to adoption** as his sons through [[Yeshua|Jesus]] Christ, according to the pleasure of his will -  to the praise of the glory of his grace that he has freely bestowed on us in his dearly loved Son.  In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace  that he lavished on us in all wisdom and insight.  He did this when he revealed to us the secret of his will, according to his good pleasure that he set forth in Christ,  toward the administration of the fullness of the times, to head up all things in Christ - the things in heaven and the things on earth.  In Christ we too have been claimed as [[God|God's]] own possession, **since we were predestined according to the one purpose of him who accomplishes all things according to the counsel of his will** so that we, who were the first to set our hope on Christ, would be to the praise of his glory.  And when you heard the word of truth (the gospel of your salvation) - when you believed in Christ - you were marked with the seal of the promised Holy Spirit,  who is the down payment of our inheritance, until the redemption of [[God|God's]] own possession, to the praise of his glory.
 ---
@@ -147,7 +147,7 @@ Let’s start with the three passages that are used most often:
   > Well that right there says it already: when you believe, you are saved. It’s not a “default” state or a thing that can never happen, it’s based solely on your response to the Gospel and Christ — repentance and faith
 - Eph 1
   Just like in [[John]], the very next verse can add some clarity: Eph 1:19 “For this reason, because I have heard of your faith in the Lord [[Yeshua|Jesus]] and your [[Love]] for all the saints”
-  This means that they weren’t truly predestined but again demonstrated faith through repenence
+  This means that they weren’t truly predestined but again demonstrated faith through repentance
 
 More generally:
 

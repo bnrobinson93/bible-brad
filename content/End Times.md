@@ -23,7 +23,7 @@ publish: true
 
 [Zechariah](#Zechariah)
 
-[Ezekeil](#Ezekeil)
+[Ezekiel](#Ezekiel)
 
 [Isaiah](#Isaiah)
 
@@ -50,7 +50,7 @@ The four beasts:
 - Eagle - stood on two feet and had a human mind
 - Bear - “get up and devour much flesh”
 - Leopard with four wings and four heads - authority given to it
-- Horned beast - 10 horns, one horn supplants 3 speakng arrogant things
+- Horned beast - 10 horns, one horn supplants 3 speaking arrogant things
 
 Interpretation:
 
@@ -66,7 +66,7 @@ The vision of the ram and goat
 - Ram with one horn longer than the other, trashing around and overpowering all others
 - A goat, from the west, floats over with a horn between its eyes
 - The goat raged against the ram, breaking its horns and trampling it
-- The goat was even more arrogant but its horn broke and four more rose in its place. From one cme another horn that grew large
+- The goat was even more arrogant but its horn broke and four more rose in its place. From one came another horn that grew large
 - “What period of time does the vision pertain?” “to 2300 evenings and mornings (6.3 years), then the sanctuary will be put right again”
 
 Interpretation (8:16-)
@@ -91,7 +91,7 @@ Seventy Weeks
 
 - Seventy weeks have been determined to put an end to rebellion and complete sin, atoning for wickedness, and bring in perpetual righteousness
 - From rebuild of Jerusalem until prince returns & temple completed: 7 + 62 weeks (1.3 years)
-- After 62 weeks (1.2 years), annointed one (messiah) will be cut off and have nothing
+- After 62 weeks (1.2 years), anointed one (messiah) will be cut off and have nothing
 - He will confirm a covenant with many for 1 week
   - In the middle of that week he will stop sacrifice
   - Many say that this will happen at 3.5 years into the tribulation period (1 week = 7 days so 7 years of tribulation ⇒ 3.5 days becomes 3.5 years)
@@ -107,7 +107,7 @@ The message from the angel:
 - A powerful king will arise and do whatever he pleases
 - Shortly after rising, it will be broken up and distributed across the earth
 - The north and south will go to war with each other
-- Many will be lead astray but its still not the end time
+- Many will be led astray but it's still not the end time
 - “When is it for?” “It is for time, times, and half a time” (time = 1 year. Time [1], times [2], and half a time [0.5] = 3.5 years). After that, “all these things will be finished”
 
 After that, everything is sealed until the end of times
@@ -118,7 +118,7 @@ Blessed are those who attain 1335 days = 3.6 years
 
 ## Zechariah
 
-## Ezekeil
+## Ezekiel
 
 ## Isaiah
 
