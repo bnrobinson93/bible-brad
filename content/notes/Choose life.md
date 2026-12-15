@@ -2,7 +2,6 @@
 aliases: choose life
 tags:
   - bible/doctrine
-  - 0🌲
 categories:
   - "[[Article]]"
 created: 2025-02-26T22:25:49-06:00

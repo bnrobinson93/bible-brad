@@ -3,7 +3,6 @@ updated: 2026-12-14T22:14:22-06:00
 created: 2025-01-23T21:55:32-06:00
 tags:
   - bible/doctrine
-  - 0🌲
 categories:
   - "[[Insight]]"
 publish: true

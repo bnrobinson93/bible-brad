@@ -3,7 +3,6 @@ aliases: []
 tags:
   - bible/bible-study
   - bible/doctrine
-  - 0🌲
 created: 2025-09-24T16:32:32-05:00
 updated: 2026-11-09T22:55:48-06:00
 categories:
