@@ -4,6 +4,10 @@ set -euo pipefail
 VAULT="/home/brad/Documents/Vault/2-Areas/Bible"
 SITE="/home/brad/Documents/code/bible-brad/content"
 
+# Pull first so the copy runs with the latest scripts. Fast-forward only: if
+# this machine has diverged, stop here rather than conflict over generated notes.
+git -C "$(dirname "$0")" pull --ff-only
+
 # One gate for the whole site: the vault's evergreen tag (0🌲). A note is
 # vouched or it is not; there is no separate publish flag to keep in sync.
 # Quartz's explicit-publish plugin wants `publish: true`, so it is stamped
