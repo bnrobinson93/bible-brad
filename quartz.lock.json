@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "article-header": {
+      "source": "./plugins/bible-brad/article-header",
+      "resolved": "/home/brad/Documents/code/bible-brad/plugins/bible-brad/article-header",
+      "commit": "local",
+      "installedAt": "2026-12-15T04:29:59.462Z"
+    },
+    "margin-rail": {
+      "source": "./plugins/bible-brad/margin-rail",
+      "resolved": "/home/brad/Documents/code/bible-brad/plugins/bible-brad/margin-rail",
+      "commit": "local",
+      "installedAt": "2026-12-15T04:29:59.461Z"
+    },
+    "teaching-index": {
+      "source": "./plugins/bible-brad/teaching-index",
+      "resolved": "/home/brad/Documents/code/bible-brad/plugins/bible-brad/teaching-index",
+      "commit": "local",
+      "installedAt": "2026-12-15T04:29:59.461Z"
+    },
+    "wordmark": {
+      "source": "./plugins/bible-brad/wordmark",
+      "resolved": "/home/brad/Documents/code/bible-brad/plugins/bible-brad/wordmark",
+      "commit": "local",
+      "installedAt": "2026-12-15T04:29:59.460Z"
+    }
+  }
+}

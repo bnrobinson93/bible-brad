@@ -43,6 +43,14 @@ configuration:
         tertiary: "#363f66"
         highlight: "#1f2138"
         textHighlight: "#b3aa0288"
+  links:
+    markdownLinkResolution: shortest
+    # Most vault wikilinks point at notes that were never published. Marking
+    # them lets custom.scss render them as plain text instead of links to 404.
+    disableBrokenWikilinks: true
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
 plugins:
   - source: "./plugins/bible-brad/wordmark"
     enabled: true
@@ -93,14 +101,6 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: false
     order: 50
-  - source: "@quartz-community/crawl-links"
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-      # Most vault wikilinks point at notes that were never published. Marking
-      # them lets custom.scss render them as plain text instead of links to 404.
-      disableBrokenWikilinks: true
-    order: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -112,24 +112,17 @@ plugins:
   - source: "@quartz-community/citations"
     enabled: false
     order: 85
-  - source: "@quartz-community/hard-line-breaks"
-    enabled: false
-    order: 90
   - source: "@quartz-community/ox-hugo"
     enabled: false
     order: 91
   - source: "@quartz-community/roam"
     enabled: false
     order: 92
-  - source: "@quartz-community/quartz-fonts"
-    enabled: true
   - source: "@quartz-themes/core"
     enabled: false
     options:
       theme: tokyo-night
       mode: both
-  - source: "@quartz-community/remove-draft"
-    enabled: true
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
@@ -142,11 +135,6 @@ plugins:
     enabled: false
   - source: "@quartz-community/alias-redirects"
     enabled: true
-  - source: "@quartz-community/content-index"
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
@@ -218,8 +206,6 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: true
-      delimiters: ---
-      language: yaml
     order: 5
 layout:
   groups:
