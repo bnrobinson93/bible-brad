@@ -10,6 +10,7 @@ categories:
 publish: true
 ---
 After years of mercy, its time.
+
 # God's Punishment Is Just 
 
 In [[Ezekiel]] 14, God speaks of his judgment and how none except the righteous should be spared. However, he then discusses how he plans to leave a few so that we may see a witness as to how judge the judgment was (v23, "you will know that nothing was done without cause").
