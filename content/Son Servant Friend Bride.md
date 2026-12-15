@@ -45,8 +45,7 @@ You know you're in this phase when talking with God through prayer or reading Sc
 
 One of the most common parallels, or [[shadow picture|shadow pictures]], for our relationship with God is that of marriage. In [[Revelation]], we read of the 144,000 and [[the marriage supper]]. This is because we are all invited to become [[144,000#The Bride of Christ|the bride of Christ]] (Rev 14 and Rev 19). [[Matt 21-28]] walks through wedding customs: the groom prepares a place, the father approves, and his friends announce his coming. In our current wandering of [[the Wilderness]] called life, we have faith of this coming reality and hope for things yet to be seen.
 
-We read that, at this phase, we will be put in charge of regions of the [[New Earth]]. Truly on the same level authority as Christ himself (gives a new meaning to co-h
-eirs, doesn't it?). At this point, we walk with Jesus daily. Love what he loves. Hate what he hates. Act exactly how he would act. Not because we have to but because we love him. This is the end goal.
+We read that, at this phase, we will be put in charge of regions of the [[New Earth]]. Truly on the same level authority as Christ himself (gives a new meaning to co-heirs, doesn't it?). At this point, we walk with Jesus daily. Love what he loves. Hate what he hates. Act exactly how he would act. Not because we have to but because we love him. This is the end goal.
 
 ## Related Reading
 
