@@ -27,5 +27,4 @@ According to Rom 12, we are to be transformed by the renewing of our minds. Paul
 - Remaining humble enough to associate with anyone, especially those of lower status than yourself
 - Doing what is right in the eyes of all
 - Living at peace with everyone - so long as it depends on you. In Paul's words, "the [[LORD]] will repay." That is, trust that God will seek vengeance. Don't take matters into your own hands: 
-> 	If your enemy is hungry, feed him; if he is thirsty, give him something to drink. In doing this, you will heap burning coals on his head
-
+>If your enemy is hungry, feed him; if he is thirsty, give him something to drink. In doing this, you will heap burning coals on his head
